@@ -1,6 +1,6 @@
 cask "wireant" do
-  version "0.12.0"
-  sha256 "d7a4648580a5b109ec9542f5a0db589c3990b3e5b9ebbdfdaf285eefb037e1a9"
+  version "0.12.1"
+  sha256 "cf59e54cb0bb1a8ec7fe6ad4541b68b3913986f56b46ab5fd31c1342d46da395"
 
   url "https://github.com/tanganyika/wireant/releases/download/v#{version}/wireant-#{version}-macos-universal.dmg"
   name "wireant"
